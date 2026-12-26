@@ -1,8 +1,14 @@
 .grid {
     display: flex;
+    width: 480px;
+    height: 480px;
+    border: 1px solid red;
 }
 
-[class^="sqr-"] {
-    border: 1px solid red;
-    padding: 5px;
+.sqr {
+    padding: 6px;
+}
+
+.is-hovered {
+    background-color: black;
 }
